@@ -37,14 +37,13 @@ Participan **Dirección**, que decide; **UTP**, que asigna tutorías; **docentes
 Usamos **10 millones de registros** anónimos. Quien saque **menos de 68 puntos** necesita tutoría: es el 25% con más riesgo. Lo mostramos como un **semáforo de 3 niveles**."
 
 ### 3. Requerimientos — Ignacio
-"Aplicamos su corrección: separamos **lo que hace el sistema (RF)** de **cómo debe funcionar (RNF)**.
-El sistema **muestra los factores que influyen** (RF1), **calcula el riesgo** alto, medio o bajo (RF2), **explica cada resultado** (RF3), **lo muestra en un panel por curso** (RF4), **da recomendaciones** (RF5) y **descarga la lista en Excel** (RF6).
-Y debe ser **preciso, rápido, privado, justo y seguro**. Todo eso lo cumplimos."
+"Aplicamos su corrección y validamos todo con **UTP**: separamos **lo que hace el sistema (RF)** de **cómo debe funcionar (RNF)**, priorizando lo obligatorio de lo importante.
+Como **obligatorios**, el sistema **muestra los factores que influyen** (RF1), **calcula el riesgo** alto, medio o bajo (RF2), **explica cada resultado** (RF3) y **da recomendaciones** (RF5). Como **importantes**, **muestra todo en un panel por curso** (RF4) y **descarga la lista en Excel** (RF6).
+Además cumple con ser **preciso, rápido, privado, justo y seguro**."
 
-### 4. Alcance y metodología — Ignacio
-"**Sí incluimos** el análisis, el modelo, el panel y el script automático. **No incluimos** conectarnos al libro de clases ni tomar decisiones solos.
-Trabajamos con **10 semanas, sin presupuesto de licencias y 3 personas**.
-Usamos **CRISP-DM**: cinco pasos ordenados — **entender, explorar, preparar, modelar y entregar**. Es simple para un equipo chico y todo quedó registrado en GitHub."
+### 4. Alcance, entregables y metodología — Ignacio
+"¿Qué le entregamos concretamente al colegio? Un **panel web interactivo para predecir notas**, un **script automático por curso** y un **informe de gestión**. Con esto ayudamos directamente a UTP a **enfocar sus tutorías a tiempo**, antes de que los alumnos reprueben, en vez de reaccionar tarde a fin de año. **No incluimos** conectarnos al libro de clases ni que el sistema decida solo.
+Trabajamos con **10 semanas, sin presupuesto para licencias y un equipo de 3 personas**, usando **CRISP-DM** en cinco pasos simples — **entender, explorar, preparar, modelar y entregar** — todo ordenado en GitHub."
 
 ### 5. Sesgos en datos y algoritmo, e impactos éticos — Felipe
 "Vimos tres cosas.
@@ -54,16 +53,16 @@ Usamos **CRISP-DM**: cinco pasos ordenados — **entender, explorar, preparar, m
 Lo consideramos así: **sin RUT ni nombres, sin género ni etnia**, revisamos que el error sea parecido en todos los grupos, y **la decisión final siempre es del profesor**."
 
 ### 6. Costos — Felipe
-"Comparamos dos opciones en pesos chilenos.
-**Opción A, software libre:** programas gratis, unos **2 millones 450 mil pesos el primer año**.
-**Opción B, plataforma pagada en la nube:** unos **8 millones 100 mil pesos el primer año**, y se pagan licencias todos los años.
-Elegimos la **A**: cuesta casi un tercio y hace lo mismo que necesita el colegio. La B solo conviene si el sistema crece a muchos colegios."
+"Comparamos dos opciones en pesos chilenos separando licencias, equipo y horas de trabajo.
+**Opción A, software libre:** **$0 en licencias**, **$350 mil** en mejora de equipo local, **$1 millón 800 mil** en horas de desarrollo del equipo humano y **$300 mil** al año de mantención: **2 millones 450 mil pesos el primer año**.
+**Opción B, plataforma pagada en la nube:** **$3 millones 600 mil** al año en licencias y servidores más **$4 millones 500 mil** en horas de integración: **8 millones 100 mil pesos el primer año**.
+Elegimos la **A**: cuesta casi un tercio, ahorra más de 5,6 millones y hace todo lo que necesita el colegio."
 
 ### 7. Riesgos — Felipe
-"Agrupamos los riesgos en cuatro tipos.
-**Ético, nivel alto:** discriminar o etiquetar; lo evitamos sin género ni etnia y con decisión del profesor.
-**Técnico, legal y financiero, nivel medio:** datos que faltan, filtración de datos de menores y gastar de más; los controlamos con avisos en el panel, datos anónimos y software gratis.
-Un riesgo **sí ocurrió**: los datos no traían **bienestar emocional**. No inventamos nada: lo avisamos en el panel."
+"Evaluamos probabilidad e impacto en cuatro tipos de riesgo.
+**Ético (probabilidad media, impacto alto — nivel ALTO):** discriminar o etiquetar; lo evitamos sin género ni etnia y dejando la decisión en manos del profesor.
+**Técnico, legal y financiero (nivel MEDIO):** que falten datos o el modelo falle, filtrar datos de menores, o gastar de más; los controlamos con avisos en el panel, datos anónimos y software gratis.
+Un riesgo **sí ocurrió**: los datos no traían **bienestar emocional**. No inventamos nada: lo dejamos avisado en el panel y propusimos una encuesta futura."
 
 ### 8. Resultados — Diego
 "El modelo se equivoca en promedio **4,5 puntos** de 100. **9 de cada 10** estimaciones quedan a menos de 10 puntos, y detecta a **9 de cada 10** alumnos en riesgo antes de la prueba. Tiene **43% menos error** que adivinar el promedio.
