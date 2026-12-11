@@ -1,102 +1,96 @@
-# Guion Concreto de Defensa — Examen Final Transversal (EFT SCY1102)
+# Guion Simple — Examen Final Transversal (EFT SCY1102)
 
-**Proyecto:** Caso 1 — Sistema de Alerta Temprana en Matemáticas  
+**Proyecto:** Sistema de Alerta Temprana en Matemáticas  
 **Equipo:** Ignacio Sobarzo · Diego Yañez · Felipe Espinoza | **Docente:** Michael Palomino B.  
-**Presentación:** `Presentacion_EFT_Caso1_Matematicas.pptx` (**10 láminas limpias, sin jerga rara**)  
-**Tiempo Total:** 10 minutos exactos (incluye **Demo en Vivo** del modelo en Streamlit)  
-**Recuerda:** La evaluación es **INDIVIDUAL** y con **preguntas cruzadas**.
+**Presentación:** `Presentacion_EFT_Caso1_Matematicas.pptx` (10 láminas)  
+**Tiempo:** 10 minutos, con demo en vivo. La nota es **individual** y habrá **preguntas cruzadas**.
+
+> **Truco:** cada lámina tiene las mismas palabras en negrita que este guion. Si te olvidas, lee la lámina en voz alta y ya está.
 
 ---
 
-## 1. Reparto Exacto para 10 Minutos (Orden Lógico)
+## 1. Reparto de tiempo
 
-| Lámina | Tiempo | Acumulado | Expositor | Qué Muestra |
-| :---: | :---: | :---: | :--- | :--- |
-| **1. Portada** | 0:20 | 0:20 | Ignacio Sobarzo | Saludo y presentación |
-| **2. Problema y Actores** | 0:50 | 1:10 | Ignacio Sobarzo | Problema, actores y corte 68 pts |
-| **3. Requerimientos RF/RNF** | 1:00 | 2:10 | Ignacio Sobarzo | RF1–RF6 corregidos, prioridad y RNF (15%) |
-| **4. Alcance y CRISP-DM** | 0:55 | 3:05 | Ignacio Sobarzo | Qué sí/no, supuestos y metodología (15%) |
-| **5. Ética y Sesgos** | 0:55 | 4:00 | Felipe Espinoza | Sesgos, impactos y cómo los evitamos (10%) |
-| **6. Costos en CLP** | 0:55 | 4:55 | Felipe Espinoza | Opción A ($2,45M) vs. Opción B ($8,1M) (10%) |
-| **7. Matriz de Riesgos** | 0:55 | 5:50 | Felipe Espinoza | 4 categorías simples + Issue #14 (10%) |
-| **8. Resultados del Modelo** | 1:00 | 6:50 | Diego Yañez | Gradient Boosting y peso de asistencia |
-| **9. Demo en Vivo (Streamlit)** | 1:55 | 8:45 | Diego Yañez | **Demo real** en navegador + CSV + drift |
-| **10. GitHub y Cierre** | 1:15 | **10:00** | Ignacio Sobarzo | Semáforo VERDE, 3 desviaciones y mejoras |
-
----
-
-## 2. Qué Decir en Cada Lámina (En Español Claro y Fácil de Recordar)
-
-### Lámina 1: Portada (0:20) — Ignacio Sobarzo
-> "Buenas tardes profesor Michael Palomino. Somos **Ignacio Sobarzo, Diego Yañez y Felipe Espinoza**, y presentamos nuestro Examen Final Transversal: el **Sistema de Alerta Temprana para el Rendimiento en Matemáticas**, integrando requerimientos, alcance, factibilidad, resultados y las mejoras aplicadas durante el semestre."
-
-### Lámina 2: Problema y Actores (0:50) — Ignacio Sobarzo
-> "El problema es concreto: hoy el colegio detecta las bajas notas en matemáticas al cierre del semestre, cuando ya es tarde para nivelar. Nuestro objetivo fue anticipar quién necesita apoyo usando datos anónimos que el colegio ya registra.
->
-> La solución está pensada para **Dirección** (define políticas), **UTP** (asigna cupos de tutoría), **docentes y Orientación** (acompañan sin sancionar), **TI** (opera el sistema) y cuidando siempre la privacidad de los **estudiantes**. Analizamos **10 millones de registros** sin datos vacíos, con promedio **75**, y fijamos el corte en **68 puntos** (el 25% más bajo) con un semáforo de 3 niveles."
-
-### Lámina 3: Requerimientos Corregidos y Priorización (1:00) — Ignacio Sobarzo
-> "En requerimientos aplicamos directamente su corrección anterior: sacamos las tareas del equipo —como limpiar datos o el análisis exploratorio— y dejamos en **RF1 a RF6** solo **lo que el sistema hace**, ordenados por prioridad.
->
-> Como **obligatorios** están mostrar el ranking de factores (**RF1**), estimar riesgo alto, medio o bajo (**RF2**), explicar el resultado simulando mejoras (**RF3**) y generar recomendaciones (**RF5**). Como **importantes**, el dashboard por curso (**RF4**) y exportar la nómina a CSV/Excel (**RF6**). Las metas quedaron como **RNF**: logramos **43% menos error** (meta 10%), **91% de riesgo detectado** (meta 70%), **0% faltantes** y respuesta en **menos de un segundo**, todo validado con UTP."
-
-### Lámina 4: Alcance y Metodología CRISP-DM (0:55) — Ignacio Sobarzo
-> "Nuestro alcance incluyó el análisis de datos, el modelo explicable, la auditoría ética, el Dashboard y el script automático; y dejó **fuera** conectar al libro de clases digital, tomar decisiones automáticas o levantar nuevas encuestas.
->
-> Trabajamos con restricciones claras: **10 semanas, presupuesto cero en licencias, 3 integrantes y la Ley 19.628**. Elegimos **CRISP-DM adaptado** frente a TDSP, Scrum y PMBOK porque es iterativo, liviano para 3 personas y fácil de explicar al colegio, sumándole control completo en GitHub. Le doy el pase a **Felipe**."
-
-### Lámina 5: Ética y Sesgos (0:55) — Felipe Espinoza
-> "Gracias Ignacio. En ética analizamos tres sesgos clave: el **socioeconómico** —porque en Chile hay una brecha histórica y el modelo podría predecir origen social—, posibles sesgos de **muestreo y medición**, y el riesgo **algorítmico** de etiquetar por escolaridad de los padres.
->
-> Sus impactos más delicados serían discriminar indirectamente, generar el **efecto Pigmalión** —bajar expectativas docentes al etiquetar a un alumno— y exponer datos sensibles de menores. ¿Cómo los evitamos? Eliminamos género y etnia, trabajamos 100% anónimo bajo la **Ley 19.628 y la Ley 21.719**, comprobamos una brecha casi nula de **0,03 puntos** por escolaridad parental y garantizamos que **la decisión final siempre es del profesor**, nunca automática."
-
-### Lámina 6: Costos en CLP y Alternativas (0:55) — Felipe Espinoza
-> "En la evaluación financiera comparamos dos opciones en pesos chilenos para el primer año. La **Opción A (Local con software libre)** cuesta **\$2.450.000 CLP el Año 1**: \$0 en licencias con Python y Streamlit, \$350.000 en mejora de equipo local, \$1.800.000 en horas de desarrollo y \$300.000 anuales de mantención interna. La **Opción B (Plataforma comercial en la nube)** sube a **\$8.100.000 CLP el Año 1** entre desarrollo cloud, Power BI Pro y servidores.
->
-> Elegimos la **Opción A** porque ahorra **más de \$5,6 millones el primer año (~70% menos)**, elimina pagos mensuales de licencias y entrega la misma precisión con automatización por lotes."
-
-### Lámina 7: Matriz de Riesgos Simple (0:55) — Felipe Espinoza
-> "Ordenamos los riesgos en las cuatro categorías principales. En nivel **Alto** quedó el **riesgo ético** de sesgo o mal uso punitivo, mitigado sacando género y etnia y dejando la decisión en manos del docente. En nivel **Medio** gestionamos el **riesgo técnico** —falta de bienestar emocional, volumen de 8 millones de filas y desgaste del modelo—, el **riesgo legal** de datos de menores —anonimización y `.gitignore`— y el **riesgo financiero** de sobrecostos —resuelto con software libre—.
->
-> El riesgo de que faltara **bienestar emocional** sí ocurrió en la práctica, así que lo registramos en GitHub (**Issue #14**) y lo dejamos advertido en el Dashboard. Le doy el pase a **Diego** para ver el modelo y la demo en vivo."
-
-### Lámina 8: Resultados del Modelo (1:00) — Diego Yañez
-> "Gracias Felipe. Antes de modelar sacamos `GPA`, lectura y ciencias por **fuga de datos**, y género y etnia por **ética**, usando solo 9 señales disponibles desde el primer mes.
->
-> En 500.000 estudiantes de prueba, **Gradient Boosting** redujo el error un **43%** frente al promedio simple, con un error habitual de solo **± 4,5 puntos**, cero sobreajuste (0,4% de brecha) y detectando al **91%** de los alumnos en riesgo real. El gran hallazgo es que **la asistencia a clases manda**, mientras el origen familiar casi no mueve la nota."
-
-### Lámina 9: Demo en Vivo — Dashboard y Script Automático (1:55) — Diego Yañez
-> "Ahora les mostramos el modelo funcionando **en vivo** en Streamlit *(cambiar al navegador con `http://localhost:8501`)*:
->
-> 1. **Resumen Colegio:** Aquí Dirección y UTP ven el error habitual, el peso de la asistencia y el aviso ético de lo que la herramienta no hace.
-> 2. **Simulador Individual:** Si bajamos la asistencia de este estudiante *(mover el slider a ~65%)*, el puntaje cae bajo 68 y el semáforo cambia al instante a rojo (**Incorporar a tutoría**), además de mostrar cuánto subiría si llega a 95% de asistencia.
-> 3. **Curso Completo (CSV):** Aquí arrastramos `ejemplo_curso_demo.csv` *(subir archivo)*; en menos de un segundo evalúa a todo el curso, filtra a los prioritarios y permite descargar la nómina lista para UTP.
-> 4. **Control automático (TI):** Tanto el Dashboard como el script CLI vigilan si el error sube más de **20% (drift)** al cargar notas reales para avisar a TI cuándo reentrenar.
->
-> *(Volver a la PPT)* Cierra **Ignacio** con el control en GitHub y las conclusiones."
-
-### Lámina 10: Control en GitHub, Desviaciones y Cierre (1:15) — Ignacio Sobarzo
-> "Para cerrar, llevamos todo el seguimiento en **GitHub** con **4 Milestones y 14 Issues**, logrando semáforo **VERDE** y 100% de los entregables cerrados. Resolvimos tres desviaciones reales: **#12** (muestra validada de 500k por memoria RAM), **#13** (ordenar 3 notebooks en 2 oficiales) y **#14** (transparentar la falta de bienestar emocional).
->
-> En conclusión, entregamos una solución precisa, ética y con **\$0 en licencias** que demuestra que cuidar la asistencia es la alerta más efectiva. Como próximos pasos proponemos: conectar la asistencia mensual del libro de clases, sumar una encuesta breve de bienestar con Orientación bajo la **Ley 21.719**, y hacer un piloto semestral con UTP. Muchas gracias, quedamos atentos a sus preguntas."
+| Lámina | Tema | Tiempo | Quién |
+| :---: | :--- | :---: | :--- |
+| 1 | Portada | 0:20 | Ignacio |
+| 2 | Problema y actores | 0:50 | Ignacio |
+| 3 | Requerimientos | 1:00 | Ignacio |
+| 4 | Alcance y metodología | 0:50 | Ignacio |
+| 5 | Sesgos en datos y algoritmo, e impactos éticos | 1:00 | Felipe |
+| 6 | Costos | 0:50 | Felipe |
+| 7 | Riesgos | 0:50 | Felipe |
+| 8 | Resultados | 0:55 | Diego |
+| 9 | Demo en vivo | 1:55 | Diego |
+| 10 | GitHub y cierre | 1:10 | Ignacio |
 
 ---
 
-## 3. Banco Rápido de Preguntas Cruzadas (Los 3 Deben Saberlas)
+## 2. Qué decir en cada lámina
 
-1. **¿Por qué eligieron la Opción A (\$2,45M) en vez de la Opción B (\$8,1M)?**
-   > Porque la Opción A usa software libre (Python, Streamlit, GitHub) con **\$0 en licencias**, ahorra **\$5,65 millones el primer año (~70% menos)** y cumple exactamente las mismas funciones para un colegio. La nube comercial solo conviene si se escala a una red grande de colegios.
-2. **¿Qué es el efecto Pigmalión?**
-   > Cuando etiquetar a un niño como "en riesgo" hace que el profesor espere menos de él y termine perjudicándolo. Lo evitamos dejando claro que el sistema es solo apoyo pedagógico y la decisión final siempre es del profesor.
-3. **¿Qué riesgo de la matriz ocurrió en la realidad?**
-   > Que el dataset no traía bienestar emocional (**Issue #14**). En vez de inventar datos, lo advertimos en el Dashboard y propusimos una encuesta futura bajo Ley 21.719.
-4. **¿Por qué corrigieron los RF y RNF?**
-   > Porque limpiar datos y hacer EDA son actividades del proyecto, no funciones del sistema; y las metas de error (10%) y detección (70%) son RNF de desempeño.
-5. **¿De dónde salió el umbral de 68 puntos?**
-   > Lo definimos nosotros con criterio UTP usando el **Percentil 25** de los datos (`68,25` pts) para priorizar al 25% con mayor necesidad de tutoría.
-6. **¿Por qué ganó Gradient Boosting si casi empata con Regresión Lineal?**
-   > Porque la relación entre asistencia y nota es casi lineal; Gradient Boosting ganó en todas las métricas sin sobreajuste (0,4% de brecha) y soporta mejor futuras variables complejas como bienestar emocional.
-7. **¿Por qué sacaron GPA, lectura y ciencias?**
-   > Por **fuga de datos**: se conocen al final del semestre, no a mitad de año.
-8. **¿Cómo saben si el modelo empieza a fallar el próximo año?**
-   > Por el monitoreo de **drift**: si al cargar notas reales el error RMSE sube más de **20%**, el sistema alerta a TI para reentrenar.
+### 1. Portada — Ignacio
+"Buenas tardes profesor. Somos Ignacio, Diego y Felipe. Presentamos nuestro **sistema de alerta temprana para matemáticas**."
+
+### 2. Problema y actores — Ignacio
+"El colegio se entera de las malas notas **al final del semestre**, cuando ya es tarde. Nuestro objetivo es **avisar a tiempo** quién necesita apoyo, con datos que el colegio ya tiene.
+Participan **Dirección**, que decide; **UTP**, que asigna tutorías; **docentes y Orientación**, que acompañan; y **TI**, que mantiene el sistema.
+Usamos **10 millones de registros** anónimos. Quien saque **menos de 68 puntos** necesita tutoría: es el 25% con más riesgo. Lo mostramos como un **semáforo de 3 niveles**."
+
+### 3. Requerimientos — Ignacio
+"Aplicamos su corrección: separamos **lo que hace el sistema (RF)** de **cómo debe funcionar (RNF)**.
+El sistema **muestra los factores que influyen** (RF1), **calcula el riesgo** alto, medio o bajo (RF2), **explica cada resultado** (RF3), **lo muestra en un panel por curso** (RF4), **da recomendaciones** (RF5) y **descarga la lista en Excel** (RF6).
+Y debe ser **preciso, rápido, privado, justo y seguro**. Todo eso lo cumplimos."
+
+### 4. Alcance y metodología — Ignacio
+"**Sí incluimos** el análisis, el modelo, el panel y el script automático. **No incluimos** conectarnos al libro de clases ni tomar decisiones solos.
+Trabajamos con **10 semanas, sin presupuesto de licencias y 3 personas**.
+Usamos **CRISP-DM**: cinco pasos ordenados — **entender, explorar, preparar, modelar y entregar**. Es simple para un equipo chico y todo quedó registrado en GitHub."
+
+### 5. Sesgos en datos y algoritmo, e impactos éticos — Felipe
+"Vimos tres cosas.
+**Sesgos en los datos:** las notas ya reflejan diferencias entre familias, no hay datos de bienestar emocional y las horas de estudio las informa el propio alumno.
+**Sesgos en el algoritmo:** podría aprender el origen social del alumno y repetir desigualdades, y solo ve números, no la situación personal.
+**Impactos éticos:** discriminar, **etiquetar a un alumno** y que el profesor espere menos de él, y el manejo de **datos de menores**.
+Lo consideramos así: **sin RUT ni nombres, sin género ni etnia**, revisamos que el error sea parecido en todos los grupos, y **la decisión final siempre es del profesor**."
+
+### 6. Costos — Felipe
+"Comparamos dos opciones en pesos chilenos.
+**Opción A, software libre:** programas gratis, unos **2 millones 450 mil pesos el primer año**.
+**Opción B, plataforma pagada en la nube:** unos **8 millones 100 mil pesos el primer año**, y se pagan licencias todos los años.
+Elegimos la **A**: cuesta casi un tercio y hace lo mismo que necesita el colegio. La B solo conviene si el sistema crece a muchos colegios."
+
+### 7. Riesgos — Felipe
+"Agrupamos los riesgos en cuatro tipos.
+**Ético, nivel alto:** discriminar o etiquetar; lo evitamos sin género ni etnia y con decisión del profesor.
+**Técnico, legal y financiero, nivel medio:** datos que faltan, filtración de datos de menores y gastar de más; los controlamos con avisos en el panel, datos anónimos y software gratis.
+Un riesgo **sí ocurrió**: los datos no traían **bienestar emocional**. No inventamos nada: lo avisamos en el panel."
+
+### 8. Resultados — Diego
+"El modelo se equivoca en promedio **4,5 puntos** de 100. **9 de cada 10** estimaciones quedan a menos de 10 puntos, y detecta a **9 de cada 10** alumnos en riesgo antes de la prueba. Tiene **43% menos error** que adivinar el promedio.
+Lo que más pesa es la **asistencia**; el origen familiar casi no influye. Usamos 9 datos que el colegio conoce al inicio y sacamos las otras notas, porque no se conocen a tiempo, y también género y etnia."
+
+### 9. Demo en vivo — Diego
+*(Abrir el navegador en `localhost:8501`.)*
+"**Uno:** en el resumen vemos lo importante para el colegio.
+**Dos:** en el simulador **bajo la asistencia** de un alumno y el semáforo **cambia a rojo**.
+**Tres:** subo el **archivo del curso** (`ejemplo_curso_demo.csv`) y sale **la lista de quién necesita tutoría**, lista para descargar.
+Y si el modelo empieza a fallar, el sistema **avisa a TI**."
+
+### 10. GitHub y cierre — Ignacio
+"Todo quedó controlado en **GitHub** con las entregas al 100%. Resolvimos **tres problemas**: un archivo gigante que resolvimos con una muestra, archivos repetidos que ordenamos, y la falta de bienestar emocional que avisamos en el panel.
+Conclusión: un sistema **simple, justo y gratis** que avisa a tiempo. Próximos pasos: **conectar la asistencia mensual**, **agregar una encuesta de bienestar** y **probarlo un semestre con UTP**. Muchas gracias."
+
+---
+
+## 3. Preguntas que pueden hacerte (respuestas cortas)
+
+1. **¿Qué es un sesgo?** Cuando los datos o el modelo tratan distinto a ciertos grupos sin que sea justo.
+2. **¿Cómo evitaron el sesgo?** Sin género ni etnia, sin RUT, revisando que el error sea parecido en todos los grupos y con decisión del profesor.
+3. **¿Qué es etiquetar?** Decirle "en riesgo" a un alumno puede hacer que el profe espere menos de él. Por eso el sistema solo avisa.
+4. **¿Por qué la opción A?** Cuesta casi un tercio, no paga licencias y hace lo mismo.
+5. **¿Qué riesgo sí ocurrió?** No había datos de bienestar emocional; lo avisamos y propusimos una encuesta.
+6. **¿Por qué cambiaron los requerimientos?** Por su corrección: limpiar datos es una tarea nuestra; los RF son lo que hace el sistema.
+7. **¿De dónde sale el 68?** Es el límite del 25% de notas más bajas. Lo definimos nosotros con UTP.
+8. **¿Por qué sacaron las otras notas?** Porque se conocen al final del semestre, no a tiempo para avisar.
+9. **¿Qué pasa si el modelo falla?** El sistema compara con las notas reales y, si el error sube mucho, avisa a TI.
+10. **¿Qué es lo que más pesa?** La asistencia a clases.
